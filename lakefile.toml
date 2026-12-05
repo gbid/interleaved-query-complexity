@@ -11,6 +11,8 @@ rev = "v4.34.1"
 name = "Results"
 srcDir = "proofs"
 roots = [
+  "BooleanPromiseBarrier",
+  "CompoundPrefix",
   "QueryAchieve",
   "QueryAdaptiveTilt",
   "QueryAdversarialBudget",
@@ -232,4 +234,5 @@ roots = [
   "QueryWorstLimit",
   "QueryWorstReliability",
   "QueryWorstReliabilityConvex",
+  "ReliabilityEnvelopeReview",
 ]

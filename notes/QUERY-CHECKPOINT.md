@@ -66,7 +66,8 @@ General results include a recursive envelope formula for the known-iid error exp
 
 Reproduction from the repository root uses the following command.
 
-    bash open-algorithm-lab/frontier/check_query_converse.sh
+    lake env python3 checks/verify_lean.py
+    bash checks/run.sh
 
 The final December 4 build first rebuilt the complete 143-module dependency base from an empty object directory and ran all eight exact Python checks. The eight latest marginal/stationarity modules then rebuilt using copies of only those freshly compiled dependency objects. These three stages exited successfully and together covered the 151 modules now in the script. There were 207 reports from the axiom printer, all restricted to propext, Classical.choice and Quot.sound, and 289 ordinary lint/deprecation warnings. The physical certificate checker verified all 53 states, 109 controls and outward logarithm bounds. Independent raw-state review enumerated 642 transitions. This is a staged clean build, and the script contains the complete dependency order for a single invocation. Reproduction script · [Raw rational checker](../checks/check_full_simplex.py)
 
